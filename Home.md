@@ -1,0 +1,10 @@
+# Engineering Exploration E14
+
+### Welcome to the KLE E14-ENGINEERING EXPLORATION
+
+Staff Incharge: Prof.Sanjeev Janawade
+
+
+|Sl.No.|Name|Address|Branch|Hobbies|Photos|
+|------|----|-------|------|-------|-----|
+|1|Saagar S K|Chikodi|Electrical & Electronics|Chess|<img src="https://user-images.githubusercontent.com/105476513/168779187-4572f6b9-f97b-46e0-9d6c-c22f2d254220.jpeg" width=150 height=200>|
