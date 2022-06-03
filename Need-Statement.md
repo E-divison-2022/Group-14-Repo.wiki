@@ -1,3 +1,5 @@
+## 1.1 Questions and answers
+
 TABLE 1:Questions and answers
 
 |**Sl NO.**|**Questions**|**Answers**|**Objective\Function\Constraint**|
@@ -14,6 +16,16 @@ TABLE 1:Questions and answers
 |10|What type of supply your looking for?|The supply has to be of battery type.|Constraint|
 |11|How long does the machine battery should last?|It should last atleast for 6-7 hours.|Constraint|
 |12|What should be the storage capacity of pesticide?|The tank should contain 1.4 litres of pesticide.|Constraint|
-|13|Can the machine be user-friendly?|Yes,it should be user friendly.|Function|
+|13|Can the machine be user-friendly?|Yes,it should be user friendly.|Objective|
 |14|How it will be useful for farmers?|It will save their time and energy.|Objective|
 |15|What is the cost for the machine?|It should be of 4000.|Constraint|
+
+## 1.2 Basic survey and requirements
+
+Table 2:Observation from a literature survey
+
+|**Sl No.**|**Observation from surveys**|**Requirements**|
+|----------|----------------------------|----------------|
+|1|Mechanism of machine|
+
+
