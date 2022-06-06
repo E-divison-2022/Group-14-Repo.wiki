@@ -23,6 +23,17 @@ Table 1: List of all identified functions.
 |17|High pesticide|
 |18|Fully charged|
 |19|Low battery|
+## 2.4 Sub System Identified
+
+1. Storage
+2. Power supply
+3. Spraying
+4. Controller
+5. Mixer
+6. Movement
+7. Holder type
+
+
 
 
 
