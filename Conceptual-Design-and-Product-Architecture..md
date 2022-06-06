@@ -33,6 +33,18 @@ Table 1: List of all identified functions.
 6. Movement
 7. Holder type
 
+## 2.5 Establshing Means-Morphological Chart
+|Si|Functions|Mean 1|Mean 2|Mean 3|
+|--|---------|------|------|------|
+|1|Sensing Bottle|Intrapted Sensor|Prototary Sensor|Ulttrasonic Sensor|
+|2|Bottle Movement|Conveyer Belt|Roller Conveyer|Prime Umatic Conveyer|
+|3|Cap Motor|Waterfall Cap Gorter|Centreuges|Rotatary System|
+|4|Placing Cap|Rotatic Arm|Slider|Vertical Pipe|
+|5|Bottle holder|Mechanical Arm|Edge Clamping|Gripper Belt|
+|6||DC Motor|stepper Motor|Servo Motor|
+
+
+
 
 
 
