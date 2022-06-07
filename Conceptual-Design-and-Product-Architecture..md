@@ -23,15 +23,26 @@ Table 1: List of all identified functions.
 |17|High pesticide|
 |18|Fully charged|
 |19|Low battery|
+
+## 2.2 Function tree
+
+<img src=https://user-images.githubusercontent.com/105477932/172327465-a37f8b66-c3d4-4487-adbc-96741f1344aa.jpeg width=900 height=700>
+
+## 2.3 Functional clustering
+
+<img src=
+
 ## 2.4 Sub System Identified
 
-1. Storage
-2. Power supply
-3. Spraying
-4. Controller
-5. Mixer
-6. Movement
-7. Holder type
+|Sl No.|Subsytems|
+|------|---------|
+|01|Storage|
+|02|Power supply|
+|03|Spraying|
+|04|Controller|
+|05|Mixer|
+|06|Movement|
+|07|Holder type|
 
 ## 2.5 Establshing Means-Morphological Chart
 |Si|subfunctions|Means 1|Means 2|Means 3|
