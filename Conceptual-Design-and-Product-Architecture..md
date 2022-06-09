@@ -30,7 +30,8 @@ Table 1: List of all identified functions.
 
 ## 2.3 Functional clustering
 
-<img src=
+<img src=https://user-images.githubusercontent.com/105477932/172760512-1c2c74a1-47b6-42f1-8695-7688a1abbe60.jpeg width=900 height=700>
+
 
 ## 2.4 Sub System Identified
 
